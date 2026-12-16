@@ -1,0 +1,13 @@
+question,must_contain,expected_pages
+What is the late fee for Insta Jumbo loan if I owe 8000?,750,8
+What is the interest rate if I do not pay in full?,3.75,11
+How do I close my credit card?,1800,17|41
+What are the overlimit charges?,2.5%|550,8
+What is the balance transfer processing fee?,1%| 250,8
+What is the processing fee for Insta Loan and Jumbo Loan?,1499|1799,8
+How much GST is charged on interest and late fees?,18%,11
+Does HDFC give free movie tickets?,NOT_FOUND,
+What is the HDFC home loan interest rate?,NOT_FOUND,
+What is the payment return charge?,2%|450,8
+What is the fee for reissuing a lost card?,199,35
+What is the pre-closure charge for Smart EMI?,3%,9|35
